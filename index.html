@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Avishkar Desai | Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f3f4f6;
+      color: #22223b;
+    }
+    header {
+      background: #22223b;
+      color: #fff;
+      padding: 2rem 0 1rem 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 0.5rem 0;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin: 0;
+      font-size: 1.25rem;
+      color: #c9ada7;
+    }
+    nav {
+      margin: 2rem 0 1.5rem 0;
+      text-align: center;
+    }
+    nav a {
+      color: #22223b;
+      background: #c9ada7;
+      padding: 0.5rem 1.2rem;
+      margin: 0 0.3rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+    nav a:hover {
+      background: #9a8c98;
+      color: #fff;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      margin-bottom: 2.5rem;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(34,34,59,0.06);
+      padding: 2rem;
+    }
+    section h2 {
+      color: #22223b;
+      margin-top: 0;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    .project-card {
+      background: #f7f7f7;
+      border-radius: 6px;
+      padding: 1rem;
+      box-shadow: 0 2px 6px rgba(34,34,59,0.03);
+      transition: box-shadow 0.2s;
+    }
+    .project-card:hover {
+      box-shadow: 0 4px 16px rgba(34,34,59,0.10);
+    }
+    .project-card h3 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.1rem;
+      color: #4a4e69;
+    }
+    .project-card p {
+      margin: 0;
+      font-size: 0.97rem;
+      color: #333;
+    }
+    footer {
+      text-align: center;
+      padding: 1.2rem 0;
+      background: #22223b;
+      color: #fff;
+      margin-top: 2rem;
+      font-size: 0.95rem;
+    }
+    @media (max-width: 600px) {
+      section {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Avishkar Desai</h1>
+    <p>Software Engineer | Web Developer | Tech Enthusiast</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hello! I'm Avishkar Desai, a passionate software engineer specializing in building modern web applications and tools. I love creating efficient, scalable, and user-friendly solutions using the latest technologies. With hands-on experience in both frontend and backend development, I enjoy tackling new challenges and continuously learning.
+      </p>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3>MyPortfolio</h3>
+          <p>A modern, responsive portfolio website to showcase my skills and projects. Built with HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="project-card">
+          <h3>TaskManager App</h3>
+          <p>A full-stack application to manage daily tasks efficiently. Features authentication, real-time updates, and analytics.</p>
+        </div>
+        <div class="project-card">
+          <h3>WeatherNow</h3>
+          <p>An interactive weather dashboard providing current updates and forecasts using public APIs.</p>
+        </div>
+        <!-- Add more projects as needed -->
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        Feel free to reach out for collaboration or just say hi!
+      </p>
+      <ul>
+        <li>Email: <a href="mailto:avishkardesai@example.com">avishkardesai@example.com</a></li>
+        <li>GitHub: <a href="https://github.com/avishkardesai" target="_blank">github.com/avishkardesai</a></li>
+        <!-- Add LinkedIn or other social as needed -->
+      </ul>
+    </section>
+  </div>
+  <footer>
+    &copy; 2025 Avishkar Desai. All rights reserved.
+  </footer>
+</body>
+</html>
